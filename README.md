@@ -4,6 +4,10 @@ Aplikasi web manajemen catatan tugas berbasis **JavaScript (Node.js ES Modules)*
 
 ---
 
+Link Video : https://drive.google.com/drive/folders/1G66WQiW_8T1YmQWQ9InxyUnWheN_eQ_0?usp=sharing
+
+Link Github : https://github.com/Bountislazy/Taskski
+
 ## Fitur Utama
 
 - **Kategori Tugas (OOP):** Mendukung `TugasKuliah` (atribut `matkul`) dan `TugasHarian` (atribut `menit`) yang mewarisi class `Tugas` dengan perhitungan skor prioritas otomatis.
