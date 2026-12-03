@@ -1,0 +1,11 @@
+{
+  "name": "catatan-tugas-web",
+  "version": "1.0.0",
+  "description": "Web Catatan Tugas Sederhana dengan OOP, RESTful JSON API, dan Docker",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test tests/app.test.js"
+  }
+}
