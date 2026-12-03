@@ -4,7 +4,7 @@ Aplikasi web manajemen catatan tugas berbasis **JavaScript (Node.js ES Modules)*
 
 ---
 
-Link Video : [https://drive.google.com/drive/folders/1G66WQiW_8T1YmQWQ9InxyUnWheN_eQ_0?usp=sharing](https://drive.google.com/file/d/1WNX2MOeJfB4PtrwbPDIyFOf0GYKEkK0s/view?usp=sharing)
+Link Video : [[https://drive.google.com/drive/folders/1G66WQiW_8T1YmQWQ9InxyUnWheN_eQ_0?usp=sharing](https://drive.google.com/file/d/1WNX2MOeJfB4PtrwbPDIyFOf0GYKEkK0s/view?usp=sharing)](https://drive.google.com/drive/folders/1G66WQiW_8T1YmQWQ9InxyUnWheN_eQ_0?usp=sharing)
 
 Link Github : https://github.com/Bountislazy/Taskski
 
